@@ -114,6 +114,45 @@ h3 {
 .content {
   padding: 30px;
   line-height: 1.44;
+  p + p,
+  p + ul {
+    margin-top: 1.44em;
+  }
+  ul li:not(:last-child) {
+    margin-bottom: 8px;
+  }
+}
+
+.nav-links {
+  text-align: center;
+  font-weight: bold;
+  justify-content: space-evenly;
+  display: flex;
+  max-width: 400px;
+  margin: 16px auto 0 auto;
+}
+
+.footer {
+  text-align: center;
+}
+
+.talk-feature {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  .talk-text {
+    flex: 1;
+  }
+  .talk-thumb {
+    flex-shrink: 0;
+    width: 240px;
+    img {
+      width: 100%;
+      display: block;
+      border-radius: 4px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+  }
 }
 
 .section-header {
@@ -122,6 +161,9 @@ h3 {
   text-align: center;
   h1 {
     margin-bottom: 16px;
+  }
+  p + p {
+    margin-top: 1.44em;
   }
 }
 
@@ -282,6 +324,14 @@ h3 {
 @media only screen and (max-width: $card-width * 2 + $card-margin * 8 + 20px * 2) {
   html {
     padding: 0;
+  }
+
+  .talk-feature {
+    flex-direction: column;
+    .talk-thumb {
+      width: 100%;
+      max-width: 320px;
+    }
   }
 
   .container {

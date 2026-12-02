@@ -32,14 +32,7 @@
     <div class="container">
         <div class="content">
             <h1>Hi, I'm Daniel <span title="The nice thing about having a unique last name is that prilik.com wasn't registered yet!">Prilik</span> 👋</h1>
-            <div style="
-                text-align: center;
-                font-weight: bold;
-                justify-content: space-evenly;
-                display: flex;
-                max-width: 400px;
-                margin: 16px auto 0 auto;
-            ">
+            <div class="nav-links">
                 <a href="https://github.com/daniel5151">github</a>
                 <span>|</span>
                 <a href="https://www.linkedin.com/in/prilik/">resume</a>
@@ -59,41 +52,51 @@
         </div>
         <div class="content">
             <p>I'm a <b><a href="https://www.usenix.org/system/files/1311_05-08_mickens.pdf" title="yes, this is a link, and if you haven't read this yet - you're in for a real treat" style="color: black">Systems Programmer</a></b> who builds robust, performant, and elegant low-level software, with a depth of knowledge in <b>Emulation</b> and <b>Virtualization</b> in particular.</p>
-            <br>
-            <p>Since ~2017, I've almost exclusively written code (both personally and professionally) in 🦀<b>Rust</b>🦀.</p>
-
+            <p>Since ~2017, I've almost exclusively written code (both personally and professionally) in 🦀<b>Rust</b>🦀</p>
             <hr>
-
-            <p>I currently live in <b>New York City</b>, helping <b>Meta</b> build their next-gen <a href="https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/">AI Training & Inference Accelerators</a>.</p>
-            <br>
-            <p>Prior to that, I worked at <b>Microsoft</b> as a core developer on <a href="https://github.com/microsoft/OpenVMM">OpenVMM</a> - a modular, cross-platform Virtual Machine Monitor (VMM), written in Rust.</p>
-            <br>
-            <p>When I'm not working / slacking / hanging out with friends, I try to find time to work on <b>open source</b> and <b>side-projects</b>. You can find links and info about most of the projects I've worked on <a href="#recent">below</a>. For the most up-to-date info on what I've been working on, check out my <a href="https://github.com/daniel5151">Github</a> profile (and for the more professionally inclined, my <a href="https://www.linkedin.com/in/prilik/">LinkedIn</a>).</p>
-            <br>
-            <p>Oh, and I graduated from the <b><span class="math-color" title="Half Math...">Software</span> <span class="eng-color" title="... and half Engineering!">Engineering</span></b> program at the <b>University of Waterloo</b> in April 2020 <span title="I wish they would add a dedicated goose emoji :'(">🦆</span>.</p>
-
+            <p>I currently live in <b>New York City</b> and work at <b>Meta</b>, hacking on <a href="https://pretalx.com/kvm-forum-2026/talk/MSMPYU/">dpio-af</a> - a Rust-native dataplane development framework (think DPDK/SPDK). Prior to that, I built out virtualization infrastructure for pre-silicon validation of MTIA - Meta's next-gen <a href="https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/">AI Training & Inference Accelerators</a>.</p>
+            <p>I used to work at <b>Microsoft</b> as a core developer on <a href="https://github.com/microsoft/OpenVMM">OpenVMM</a> - a modular, cross-platform Virtual Machine Monitor (VMM), written in Rust.</p>
+            <p>And before that, I interned at <a href="https://www.microsoft.com/" title="Microsoft - Azure IoT">all</a> <a href="https://www.google.com/" title="Google - ChromeOS">sorts</a> <a href="https://www.apple.com/" title="Apple - Platform Architecture">of</a> <a href="https://www.thecoalitionstudio.com/" title="Microsoft - The Coalition">companies</a>, graduating with a degree in <b><span class="math-color" title="Half Math...">Software</span> <span class="eng-color" title="... and half Engineering!">Engineering</span></b> from the <b>University of Waterloo</b> in April 2020 <span title="I wish they would add a dedicated goose emoji :'(">🦆</span></p>
             <hr>
-
-            <p>When the mood strikes, I'll occasionally <b><a href="blog">blog</a></b> about cool projects I've worked on, or technical topics I find interesting.</p>
+            <p>When I'm not working / slacking / hanging out with friends, I try to find time to work on <b>open source</b> and <b>side projects</b>. You can find links and info about notable projects I've worked on <a href="#recent">below</a>.</p>
+            <p>For the most up-to-date info on what I've been working on, check out my <a href="https://github.com/daniel5151">GitHub</a> profile.</p>
+            <hr>
+            <p>I'll occasionally <b><a href="blog">blog</a></b> about cool projects I've worked on, or technical topics I find interesting.</p>
             <p>Some posts I'm particularly proud of include:</p>
-            <br>
             <ul>
-                <li style="margin-bottom: 8px;">
+                <li>
                     <b><a href="blog/wideNES">wideNES - Peeking Past the Edge of NES Games</a></b>
                     <br>
-                    An explanation and exploration of <i>wideNES</i>, a novel technique I came up with to automatically and interactively map-out NES games in real time. This writeup hit the front-page of <a href="https://news.ycombinator.com/item?id=17856734">Hacker News</a>, and was covered on several tech news sites! (<i><a href="https://arstechnica.com/gaming/2018/08/widenes-emulation-expands-nes-scenes-past-the-usual-sd-screen-borders/">Ars Technica</a></i>, <i><a href="https://hackaday.com/2018/08/30/metroid-zelda-and-castelvania-auto-mapped-with-nes-emulation-heuristics/">Hackaday</a></i>, <i><a href="https://www.kotaku.com.au/2018/09/widenes-lets-you-play-classic-nintendo-games-like-never-before/">Kotaku</a></i>). It also directly inspired <a href="https://kemenaran.winosx.com/posts/widegb-playing-game-boy-games-on-wide-screens/">WideGB</a>, a project which brought the wideNES technique to the Gameboy/Gameboy Color!
+                    An explanation and exploration of <i>wideNES</i>, a novel technique I came up with to automatically and interactively map-out NES games in real time. This write-up hit the front page of <a href="https://news.ycombinator.com/item?id=17856734">Hacker News</a>, and was covered on several tech news sites (<i><a href="https://arstechnica.com/gaming/2018/08/widenes-emulation-expands-nes-scenes-past-the-usual-sd-screen-borders/">Ars Technica</a></i>, <i><a href="https://hackaday.com/2018/08/30/metroid-zelda-and-castelvania-auto-mapped-with-nes-emulation-heuristics/">Hackaday</a></i>, <i><a href="https://web.archive.org/web/20210225054145/https://www.kotaku.com.au/2018/09/widenes-lets-you-play-classic-nintendo-games-like-never-before/">Kotaku</a></i>)! It also directly inspired <a href="https://kemenaran.winosx.com/posts/widegb-playing-game-boy-games-on-wide-screens/">WideGB</a>, a project which brought the wideNES technique to the Gameboy/Gameboy Color!
                 </li>
-                <li style="margin-bottom: 8px;">
+                <li>
                     <b><a href="blog/post/emoji-shortcodes">A Quest to Find a Highly Compressed Emoji :shortcode: Lookup Function</a></b>
                     <br>
-                    A lighthearted writeup about my adventures in optimizing a :shortcode: to emoji lookup function to take up the least amount of static storage (code + data) as possible. I ended up going down a bit of a rabbit hole learning about perfect hashing, probabilistic data structures, and 2D dynamic programming algorithms, and I thought it'd be fun to share what I learned with other folks 😄
+                    A lighthearted write-up about my adventures in optimizing a :shortcode: to emoji lookup function to take up the little static storage (code + data) as possible. I ended up going down a bit of a rabbit hole learning about perfect hashing, probabilistic data structures, and 2D dynamic programming algorithms, and I thought it'd be fun to share what I learned with other folks 😄
                 </li>
+                <li>
+                    <b><a href="https://prilik.com/blog/post/automating-ac-nyc/">Turning a Dumb AC Unit Smart (Without Losing My Security Deposit)</a></b>
+                    <br>
+                    My NYC rental apartment's AC unit only had analog knobs - no wall-mounted thermostat, no remote control. Using ~$15 of parts (an ESP32, a stepper motor, an L-bracket, a binder clip, and some cardboard padding), I MacGyvered together my own Home Assistant-controlled smart AC
+                </li>
+                <!--
                 <li>
                     <b><a href="blog/2019/05/16/crosvm-paravirt.html">Paravirtualized Devices in crosvm - a Performance Panacea for Modern Virtual Machines</a></b>
                     <br>
                     A deep-dive into <i>paravirtualized devices</i>, and how they enable virtual machines to reach near-native performance in IO-bound tasks. I compare and contrast two different implementations of a basic RNG device, walking though each device's hypervisor implementation and kernel driver, and discussing how each approach balances performance and complexity.
                 </li>
+                -->
             </ul>
+            <hr>
+            <div class="talk-feature">
+                <div class="talk-text">
+                    <p>Aside from the many internal talks I've given over the years, I've also presented at <b>RustConf 2026</b>, discussing my work on <b>Inlinable Dyn Extension Traits (IDETs)</b> - an API design pattern for zero-overhead optional trait methods on <i>dyn Trait</i> objects.</p>
+                    <p>Check out the <a href="https://www.youtube.com/watch?v=A3fXnP6GkKw">talk recording on YouTube</a>, the <a href="https://rustconf2026.sched.com/event/2KHss/">RustConf 2026 schedule page</a>, or the accompanying <a href="https://github.com/daniel5151/inlinable-dyn-extension-traits">code &amp; benchmarks</a>.</p>
+                </div>
+                <a class="talk-thumb" href="https://www.youtube.com/watch?v=A3fXnP6GkKw" title="Watch the RustConf 2026 talk on YouTube">
+                    <img src="resources/thumbs/rustconf2026_talk.jpg" alt="RustConf 2026 Talk: Inlinable Dyn Extension Traits">
+                </a>
+            </div>
             <!--
             <hr>
             <p>If anything here catches your eye and you're interested in getting in touch, I'd love to talk!</p>
@@ -109,7 +112,6 @@
         <div class="section-header">
             <h1>Notable Open Source Projects</h1>
             <p>These projects all have at least one thing in common: they are still actively being used by folks to this day!</p>
-            <br>
             <p>Sure, the other projects I've worked on are cool and all, but the community aspect makes these projects a bit more special :)</p>
         </div>
         <div class="projects">
@@ -149,7 +151,7 @@
             <div class="card">
                 <a href="https://github.com/qmk/qmk_firmware/pulls?q=author%3Adaniel5151">
                     <div class="title"><span>QMK Firmware (contributor)</span></div>
-                    <div class="img-container"><img style="padding: 16px;" src="resources/thumbs/qmk_icon.png"></div>
+                    <div class="img-container"><img src="resources/thumbs/qmk_icon.png"></div>
                     <div class="year">2019</div>
                 </a>
                 <div class="outer-text">
@@ -161,7 +163,6 @@
         <div class="section-header">
             <h1>Emulation</h1>
             <p>Growing up, I loved playing retro games on my PC using emulators, and as I learned more about computer architecture and low-level programming, I discovered that I loved writing emulators as well!</p>
-            <br>
             <p>I've written emulators for retro game consoles, simple educational VMs, obscure single-board computers, and classic fruit-themed music players.</p>
         </div>
         <div class="projects">
@@ -170,10 +171,10 @@
                 <a href="https://github.com/daniel5151/clicky">
                     <div class="title"><span>clicky</span></div>
                     <div class="img-container"><img src="resources/thumbs/clicky.png"></div>
-                    <div class="year">2019-2021</div>
+                    <div class="year">2019-2021, 2025+</div>
                 </a>
                 <div class="outer-text">
-                    <div class="inner-text">As far as I can tell, this is the world's first (public) clickwheel iPod emulator. It's very WIP, but it can already boot some homebrew!</div>
+                    <div class="inner-text">A clickwheel iPod emulator in Rust. Now led by new maintainers, it boots RetailOS and Rockbox across several classic iPod models!</div>
                 </div>
             </div>
             <div class="card">
@@ -231,9 +232,39 @@
 
         <div class="section-header">
             <h1>One-Offs</h1>
-            <p>These projects don't really fit into any other category, but hey, they're still pretty neat little projects!</p>
+            <p>These projects don't really fit into any other category, but hey, they're still pretty neat!</p>
         </div>
         <div class="projects">
+            <div class="card">
+                <a href="https://github.com/daniel5151/gh3_mqtt">
+                    <div class="title"><span>gh3_mqtt</span></div>
+                    <div class="img-container"><img src="resources/thumbs/gh3_mqtt.webp"></div>
+                    <div class="year">2026</div>
+                </a>
+                <div class="outer-text">
+                    <div class="inner-text">A Guitar Hero III PC plugin that broadcasts gameplay state over MQTT. This enables silly automations like, say, flashing the lights when you hit Star Power!</div>
+                </div>
+            </div>
+            <div class="card">
+                <a href="https://github.com/daniel5151/vizio-elevate-ctl">
+                    <div class="title"><span>vizio-elevate-ctl</span></div>
+                    <div class="img-container"><img src="resources/thumbs/vizio-elevate.png"></div>
+                    <div class="year">2026</div>
+                </a>
+                <div class="outer-text">
+                    <div class="inner-text">A Bluetooth LE Home Assistant integration and Rust CLI for controlling VIZIO Elevate soundbars, audio modes, and speaker LEDs.</div>
+                </div>
+            </div>
+            <div class="card">
+                <a href="https://github.com/daniel5151/winaudiopan">
+                    <div class="title"><span>winaudiopan</span></div>
+                    <div class="img-container"><img src="resources/thumbs/winaudiopan.jpg"></div>
+                    <div class="year">2026</div>
+                </a>
+                <div class="outer-text">
+                    <div class="inner-text">(shitpost) Chinese bible on the left, Mozart on the right. Pans Windows audio per-app (and per-tab!) based on window position.</div>
+                </div>
+            </div>
             <div class="card">
                 <a href="https://github.com/daniel5151/vrai-tracer">
                     <div class="title"><span>vrai-tracer</span></div>
@@ -269,10 +300,8 @@
         <div class="section-header">
             <h1>Hackathon Projects</h1>
             <p>Ahh, the Hackathon.</p>
-            <br>
             <p>A whirlwind weekend of free pizza, soft drinks, and sleep deprivation.</p>
             <p>Truly a quintessential part of the CS undergraduate experience!</p>
-            <br>
             <p>Here are some of the Hackathon projects that I'm particularly proud of. For a full list of all the hackathon "experiments" I've worked on (including some <a href="https://devpost.com/software/dis-mah-jam">really</a> <a href="https://devpost.com/software/intameme-js">dumb</a> ones), check out my <a href="https://devpost.com/daniel5151">Devpost</a> profile.</p>
         </div>
         <div class="projects">
@@ -318,7 +347,6 @@
         <div class="section-header">
             <h1>Older JavaScript Projects</h1>
             <p>I don't really work with JavaScript much these days, but from ~2013 to 2017, JavaScript was my go-to language.</p>
-            <br>
             <p> Unlike most of my more recent infrastructure/hardware/low-level work, these older projects tend to be much more visual and interactive. If you've got some time to kill, some of these projects can be great little time wasters!</p>
         </div>
         <div class="projects">
@@ -418,7 +446,7 @@
         <h1>University Lecture Notes</h1>
         <div class="projects">
             <div class="card small-card">
-                <a href="http://prilik.ca/cs137lecturenotes">
+                <a href="https://prilik.com/cs137lecturenotes">
                     <div class="title"><span>CS-137</span></div>
                     <div class="img-container"><img src="resources/thumbs/c.png"></div>
                     <div class="year">2015</div>
@@ -428,7 +456,7 @@
                 </div>
             </div>
             <div class="card small-card">
-                <a href="http://prilik.ca/cs241lecturenotes">
+                <a href="https://prilik.com/cs241lecturenotes">
                     <div class="title"><span>CS-241</span></div>
                     <div class="img-container"><img src="resources/thumbs/cs241.png"></div>
                     <div class="year">2016</div>
@@ -439,11 +467,10 @@
             </div>
         </div>
 
-        <div class="content" style="text-align: center;">
+        <div class="content footer">
             <p>Email: <a href="mailto:daniel@prilik.com">daniel@prilik.com</a></p>
             <p>GitHub: <a href="https://github.com/daniel5151">daniel5151</a></p>
-            <br>
-            <p>Hosted with Github Pages</p>
+            <p>Hosted with GitHub Pages</p>
         </div>
 
     </div>
